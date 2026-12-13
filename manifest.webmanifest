@@ -65,5 +65,6 @@
       },
       "launch_type": "multiple-clients"
     }
-  ]
+  ],
+  "orientation": "any"
 }
